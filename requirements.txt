@@ -1,0 +1,16 @@
+# Core (always needed)
+numpy>=1.26
+
+# Realtime GPU (VisPy + backend)
+vispy>=0.14
+pyglet>=2.0
+
+# Optional: Matplotlib fallback / offline plotting
+matplotlib>=3.8
+
+# Optional: video export (only if you want to export MP4 via ffmpeg)
+imageio>=2.34
+imageio-ffmpeg>=0.4.9
+
+# Optional: faster CPU math on some setups (not required)
+# numba>=0.59
